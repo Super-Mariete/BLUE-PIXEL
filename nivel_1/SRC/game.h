@@ -9,12 +9,13 @@
 # define PLAYER_SIZE 10.0f
 # define PLAYER_SPEED 5.0f
 
-typedef struct s_game {
+typedef struct s_game
+{
     SDL_Window      *window;
     SDL_Renderer    *renderer;
     SDL_FRect       player;      // Cuadrado azul
     SDL_FRect       boundary;    // Rectángulo rojo
     bool            is_running;
-} t_game;
+}	t_game;
 
 #endif
