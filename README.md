@@ -4,6 +4,9 @@
 El objetivo principal de este proyecto es el aprendizaje autodidacta del desarrollo de videojuegos y la arquitectura de motores gráficos desde sus cimientos. A través de este repositorio, se explorarán los conceptos fundamentales de la programación de bajo nivel aplicada a gráficos, gestión de memoria y lógica de tiempo real.
 
 ----
+Es importante destacar que, en estos niveles, el enfoque principal estará en el desarrollo de las mecánicas del juego, asumiendo que los archivos de mapa proporcionados son válidos y bien formados.
+
+----
 Este es un viaje de aprendizaje incremental donde cada avance será documentado de forma independiente para facilitar la comprensión de las herramientas utilizadas.
 
 ## El Lenguaje: C
